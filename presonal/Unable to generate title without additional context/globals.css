@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Professional Dark Theme Colors */
+    --background: 222 84% 4.9%; /* Rich dark blue-gray */
+    --foreground: 210 40% 98%; /* Pure white text */
+
+    --card: 222 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary: Professional Blue */
+    --primary: 217 91% 60%; /* Bright blue for CTAs */
+    --primary-foreground: 222 84% 4.9%;
+
+    /* Secondary: Neutral Gray */
+    --secondary: 217 32% 17%; /* Dark blue-gray */
+    --secondary-foreground: 210 40% 98%;
+
+    /* Muted: Subtle backgrounds and secondary text */
+    --muted: 217 32% 17%;
+    --muted-foreground: 215 20.2% 65.1%; /* Light gray for secondary text */
+
+    /* Accent: Vibrant highlight color */
+    --accent: 142 76% 36%; /* Professional green */
+    --accent-foreground: 355 100% 97%;
+
+    /* Text Hierarchy Colors */
+    --text-primary: 210 40% 98%; /* Main headings - pure white */
+    --text-secondary: 215 20.2% 85%; /* Subheadings - light gray */
+    --text-body: 215 20.2% 65.1%; /* Body text - medium gray */
+    --text-muted: 215 13.8% 50%; /* Subtle text - darker gray */
+
+    /* Semantic Colors */
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --error: 0 84.2% 60.2%;
+    --info: 217 91% 60%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 32% 17%;
+    --input: 217 32% 17%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+}
+
+@layer utilities {
+  .glow-primary {
+    text-shadow: 0 0 5px hsl(var(--primary) / 0.8), 0 0 10px hsl(var(--primary) / 0.6), 0 0 15px hsl(var(--primary) / 0.4);
+  }
+  .glow-accent {
+    text-shadow: 0 0 5px hsl(var(--accent) / 0.8), 0 0 10px hsl(var(--accent) / 0.6), 0 0 15px hsl(var(--accent) / 0.4);
+  }
+  .animate-gradient-x {
+    animation: gradient-x 5s ease infinite;
+  }
+}
+
+@keyframes gradient-x {
+  0%, 100% {
+    background-size: 200% 200%;
+    background-position: left center;
+  }
+  50% {
+    background-size: 200% 200%;
+    background-position: right center;
+  }
+}
+
+/* Base styles from original project */
+.particle-bg {
+  position: relative;
+  background-color: hsl(var(--background));
+}
+.section-bg {
+  background-color: hsl(var(--background));
+}
+.section-bg-alt {
+  background-color: hsl(var(--muted) / 0.2);
+}
+.glassmorphism {
+  background: hsl(var(--muted) / 0.3);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}

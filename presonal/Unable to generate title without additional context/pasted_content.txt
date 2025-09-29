@@ -1,0 +1,295 @@
+<portfolio_prompt>
+Goal
+Design a modern, dark-only portfolio website for Kumar Naidu Chukka that blends a professional, recruiter-friendly layout with bold, neon-accented tech aesthetics. The site should showcase his data analytics + AI capabilities, marketing-context fluency, and hands-on ML/GenAI projects, with dynamic project/certification management and a polished, immersive UX.
+
+Introduction (Summary + Headshot)
+- Name: Kumar Naidu Chukka
+- One-liner/tagline options (choose one or A/B test):
+  - Turning data into decisions: analytics, ML prototypes, and GenAI with marketing context.
+  - Data analytics + AI, powered by business storytelling and cloud-first ML.
+  - From dashboards to deployable ML: measurable impact with explainable, reliable solutions.
+- Short bio (2–4 sentences, use in About/Hero):
+  - Kumar is an emerging data analytics professional blending marketing context with cloud-first machine learning. He has interned at ForestNation (digital marketing analytics) and IBM Cloud via Edunet Foundation (end-to-end ML lifecycle: EDA, feature engineering, model evaluation, and lightweight deployment). His toolkit spans Python, SQL, Power BI, and foundational NLP/ML, with a growing focus on GenAI and agentic workflows. He specializes in translating data into clear business narratives, building decision-ready dashboards, and prototyping reliable, explainable ML solutions.
+- Profile picture: Include a professional headshot (front-facing, neutral/dark background). Display as a rounded portrait (16:9 or 1:1 crop), with a subtle neon ring glow (teal) and accessible alt text: “Kumar Naidu Chukka — Data Analytics and AI professional.”
+
+Site Structure (sections)
+1) Home
+2) About
+3) Skills
+4) Services
+5) Portfolio (Projects)
+6) Experience
+7) Education
+8) Certifications
+9) Contact
+Optional: Blog/Notes (short write-ups, case notes, tutorials), Playground/Demos (interactive AI/analytics demos)
+
+Section Details
+
+1) Home
+- Hero: Dark, immersive hero with an interactive 3D data-viz motif (animated neural nodes/abstract data cloud).
+  - Implement via 3Dverse or Three.js; include graceful fallback (static SVG/animated Lottie) for low-power devices.
+  - Overlay tagline + subtext + CTAs.
+- CTAs:
+  - View Projects (scroll to Portfolio)
+  - Download CV (link to provided resume PDF when available)
+  - Contact Me (jump to Contact)
+- Quick credibility strip (icons): Python, SQL, Power BI, Scikit-learn, TensorFlow, IBM Cloud, AWS, LangChain (vector logos as monochrome outlined icons with neon hover glow).
+- Key value props (3 cards, concise):
+  - Business-first analytics
+  - Reliable ML prototypes
+  - GenAI + agentic workflows
+- Subtle particle field in background with parallax and micro-interactions on hover.
+
+2) About
+- Use the refined bio above in 2–3 short paragraphs.
+- Add bullets:
+  - Location: Vizianagaram, Andhra Pradesh, India (IST)
+  - Focus areas: Analytics storytelling, KPI dashboards, explainable ML, GenAI/RAG/agentic workflows
+  - Tooling: Python, SQL, Power BI, Scikit-learn, TensorFlow/Keras, NLTK, IBM Cloud, AWS (S3, Lambda), Streamlit
+- Add a “How I work” mini-process (icons):
+  - Discover → Analyze → Build → Validate → Explain → Iterate
+- Optional: A small stat row (e.g., Projects completed, Tools used, Project categories).
+
+3) Skills (tag-based, grouped chips with hover tooltips)
+- Core Technical Skills
+  - Programming & Data: Python, SQL, Pandas, NumPy
+  - Data Visualization & BI: Power BI, Matplotlib, Seaborn
+  - Machine Learning & AI: Scikit-learn, TensorFlow, Keras, RAG models, Agent AI, NLP (NLTK, tokenizers)
+  - Cloud Platforms: IBM Cloud, AWS (S3, Lambda)
+  - Automation & Tools: Streamlit, OpenCV, Excel
+- Digital Marketing Skills
+  - SEO, SMM (Facebook, Instagram, LinkedIn), Content Strategy, Campaign Management
+  - Google Analytics & Reporting, Backlinking, Keyword Research, Email Marketing basics
+- Soft Skills
+  - Data storytelling, Stakeholder communication, Problem-solving, Cross-functional collaboration, Experimentation/iterative learning
+- Display style: segmented groups with neon pill chips; optional proficiency bars are subtle or omit (to keep it modern/minimal).
+
+4) Services (cards with clear deliverables, stack, timelines)
+- Data Analytics & Dashboards
+  - Deliverables: Interactive dashboards, trend analyses, KPI reports
+  - Stack: Python, Power BI, SQL, Pandas
+  - Timeline: 1–2 weeks (data size dependent)
+  - Pricing: Per-project
+- Machine Learning Prototypes
+  - Deliverables: Classification/regression models, churn prediction, POC demos
+  - Stack: Scikit-learn, TensorFlow, Keras, IBM Cloud, AWS
+  - Timeline: 2–4 weeks
+  - Pricing: Per-project or milestone-based
+- NLP & GenAI Solutions
+  - Deliverables: RAG chatbots, summarization tools, sentiment analysis
+  - Stack: Python, NLTK, Hugging Face, LangChain, AWS Lambda
+  - Timeline: 2–3 weeks
+  - Pricing: Per-project
+- Digital Marketing Analytics
+  - Deliverables: SEO audits, backlink reports, social campaign performance, content strategy dashboards
+  - Stack: GA, SEMrush, Ahrefs, Excel, Python
+  - Timeline: 1–2 weeks per analysis
+  - Pricing: Fixed per audit/report
+- End-to-End Marketing Campaigns (optional)
+  - Deliverables: Keyword research, content strategy, SEO optimization, social posts, analytics tracking
+  - Stack: WordPress, Canva, GA, Meta Ads Manager
+  - Timeline: Monthly retainer
+  - Pricing: Retainer
+
+5) Portfolio (Projects)
+- Layout: Card grid with filters (Analytics, ML, NLP/GenAI, Marketing, Healthcare, Recommender).
+- Each card: Title, 1–2 line goal, tags (stack), result metric/impact, and “View Case” button.
+- Detail modal/page fields: Goal/Problem, Role/Contribution, Tools/Stack, Outcome/Impact, Links (GitHub/demo/Power BI).
+- Projects to include:
+  - Retail Sales Performance Dashboard
+    - Role: Data cleaning, transformation, Power BI dev
+    - Stack: Python, Pandas, Power BI, SQL
+    - Outcome: Reduced inconsistencies by 30%; identified underperforming regions for targeted campaigns
+  - Telecom Customer Churn Prediction
+    - Role: Data prep, model dev, hyperparameter tuning; Streamlit app docs
+    - Stack: Python, Scikit-learn, Pandas, Matplotlib, Streamlit
+    - Outcome: 82% accuracy; 50% faster processing; 40% efficiency improvement
+  - Text Summarization Tool
+    - Role: End-to-end model building and evaluation
+    - Stack: Python, NLTK, Pandas
+    - Outcome: Cut study time by ~50% via concise summaries
+  - Customer Sentiment Analysis (Social Media)
+    - Role: API-based data collection, modeling, viz
+    - Stack: Python, NLP, NLTK, Matplotlib, Power BI
+    - Outcome: Improved ad targeting by ~25%
+  - Marketing Campaign Performance Analysis
+    - Role: KPI definitions (CTR, CVR, engagement), dashboarding
+    - Stack: GA, Power BI, Excel, Python
+    - Outcome: +20% campaign efficiency by reallocating spend
+  - E-commerce Product Recommendation System
+    - Role: Collaborative filtering, prototype deployment
+    - Stack: Python, Pandas, Scikit-learn, Streamlit
+    - Outcome: +15% upsell opportunities in tests
+  - Healthcare Patient Data Analysis
+    - Role: Feature engineering, predictive modeling, viz
+    - Stack: Python, SQL, Power BI, Scikit-learn
+    - Outcome: 78% accuracy predicting risk factors
+- Include “Add Project” admin-only control (see Dynamic Content below).
+
+6) Experience (timeline layout)
+- Digital Marketing Analyst (Intern) — ForestNation — Hyderabad — Jun 2025 to Sep 2025
+  - Connected analytics to campaign outcomes and content strategy; built KPI dashboards
+  - Tools: Google Analytics, Power BI, Excel, Python
+- ML/Data Intern — IBM Cloud (via Edunet Foundation) — Jul 2025 to Aug 2025
+  - Hands-on across ML lifecycle: EDA, feature engineering, model evaluation, lightweight deployment patterns
+  - Tools: Python, Scikit-learn, TensorFlow/Keras, IBM watsonx
+- Display style: vertical timeline with glowing milestones; each item opens a mini modal with responsibilities/impact.
+
+7) Education
+- B.Sc. (Statistics, Data Analytics) — Aditya Degree College — CGPA: 7.57
+  - Academic project: AWS project
+  - Year: not provided
+- Class XII (MPC) — Sri Chaitanya Junior College — 68.4%
+  - Year: not provided
+
+8) Certifications
+- Section goal: responsive grid/slider of certificates with badges/logos.
+- Since none were provided, include placeholder cards and dynamic add/update (see Dynamic Content).
+- Fields: Title, Issuer, Year/Date, Link to Badge/Certificate (optional).
+- Include “+ Add Certification” admin-only button.
+
+9) Contact
+- Display:
+  - Email: chukkakumar222@gmail.com (click-to-copy + mailto)
+  - Location/Timezone: Vizianagaram, Andhra Pradesh, India (IST)
+  - LinkedIn: linkedin.com/in/kumarnaiduchukka
+  - GitHub: github.com/KumarNaiduChukka
+  - Kaggle: optional (show when provided)
+  - Download CV: link to resume PDF (show when provided)
+- Contact Form (send submissions to chukkakumar222@gmail.com)
+  - Fields: Name, Email, Message
+  - Validation: required fields, email format, inline errors, success state
+  - Anti-spam: honeypot + reCAPTCHA; server-side validation
+  - Accessibility: labeled inputs, keyboard navigable, ARIA alerts
+
+Design System & Style
+- Mode: Dark-only (professional, immersive)
+- Vibe: Modern tech + Bold & vibrant (AI/Data personality)
+- Accent colors (Dora-inspired):
+  - Neon Teal: #00FFD8 (primary accent)
+  - Electric Blue: #4CC3FF (secondary)
+  - Magenta: #FF3CA6 (tertiary/highlight)
+- Neutrals:
+  - Background base: #0B0F14
+  - Surface: #0F141B / #111827 (cards, glass panels)
+  - Sub-surface: #1F2937 (hover/active states)
+  - Text: #E5E7EB (primary), #94A3B8 (secondary)
+- Gradients & glows:
+  - Teal→Blue gradient for CTAs; soft magenta outer glow for focus states.
+- Typography:
+  - Headings: Space Grotesk (futuristic edge)
+  - Body: Inter (clean, readable)
+  - Code snippets: a monospace (e.g., JetBrains Mono or Fira Code) for any technical callouts
+- UI Style:
+  - Card-based + subtle Glassmorphism (translucent blur with glowing accents)
+  - Corner radius: 12–24px
+  - Shadows: soft layered shadows + neon focus ring
+- Iconography: Lucide/Tabler icons, stroke-only; neon hover glow
+- Hero Visual:
+  - Interactive 3D network (3Dverse/Three.js) with orbiting particles reacting to scroll/hover
+  - FPS-aware throttling; fallback static/animated SVG for mobile
+- Motion:
+  - Subtle scroll-triggered animations (fade, reveal, float)
+  - Micro-interactions: hover lifts, button glow pulses, particle orbit on CTA hover
+  - Keep motion duration 200–400ms; respect “prefers-reduced-motion”
+
+Dynamic Content (Projects & Certifications)
+- Admin-only controls:
+  - “+ Add New Project” button (hidden to public; visible to logged-in owner/admin)
+  - “+ Add Certification” button (same visibility)
+- Storage options (choose one):
+  - JSON files (projects.json, certifications.json) loaded dynamically (no code changes for content updates)
+  - Google Sheets/Airtable with API bridge for non-technical updates
+  - Headless CMS (Sanity/Contentful) if preferred
+- Data model (field names):
+  - Project: id, title, goal, role, tools (array), outcome, category/tags (array), link (optional), featured (bool), date (optional)
+  - Certification: id, title, issuer, year/date, link (optional), badgeImg (optional)
+- UX:
+  - Smooth in-page updates (AJAX/React state) without full reload
+  - Toast feedback for add/update; optimistic UI with rollback on error
+
+Accessibility & Performance
+- Accessibility:
+  - WCAG 2.1 AA: color contrast, focus states, keyboard navigation, ARIA where needed
+  - Form labels, descriptive alt text, semantic headings (H1–H3)
+  - Respect prefers-reduced-motion; pause animations option
+- Performance:
+  - Lazy-load heavy assets (3D, images); responsive images (srcset, WebP/AVIF)
+  - Code-split 3D/animation bundles; prefetch routes
+  - LCP < 2.5s on 3G/4G; Lighthouse ≥ 90 across categories
+- Security:
+  - Sanitize form inputs; server-side validation; rate limit contact submission endpoint
+  - Hide admin controls behind authentication; do not expose write keys client-side
+
+Engineering Notes (suggested stack)
+- Frontend: Next.js/React + Tailwind CSS (or CSS variables) + Framer Motion (for micro-interactions)
+- 3D: 3Dverse embed or Three.js (with minimal geometry + GPU-friendly shaders)
+- State/data: Local JSON or lightweight CMS/Google Sheets connector
+- Forms: Serverless function (Vercel/Netlify/AWS Lambda) sending email to chukkakumar222@gmail.com
+- Deployment: Vercel/Netlify; enable HTTPS, HTTP/2; analytics with Google Analytics 4
+- SEO:
+  - Meta title: “Kumar Naidu Chukka — Data Analytics, ML & GenAI Portfolio”
+  - Meta description: “Data analytics and AI professional focused on KPI dashboards, explainable ML prototypes, and GenAI solutions. View projects, services, and contact.”
+  - Open Graph/Twitter cards; schema.org Person + WebSite + Project where relevant
+  - Favicon + social preview image (dark background with neon accents)
+- Navigation:
+  - Sticky top nav with subtle glass blur; section anchors; active section highlights
+  - Back-to-top floating button with glow
+
+Content to Include (from user)
+- Name: Kumar Naidu Chukka
+- Bio focus: analytics with marketing context, cloud-first ML; ForestNation + IBM Cloud internships; Python/SQL/Power BI/NLP; interest in GenAI/agentic workflows; reliable, explainable, impact-oriented
+- Education:
+  - B.Sc. — Aditya Degree College (Statistics, Data Analytics), CGPA 7.57, Academic project: AWS project (years not provided)
+  - Class XII — Sri Chaitanya Junior College, MPC, 68.4% (year not provided)
+- Experience:
+  - Digital Marketing Analyst (Intern) — ForestNation, Hyderabad — Jun 2025–Sep 2025
+  - ML/Data Intern — IBM Cloud (via Edunet Foundation) — Jul 2025–Aug 2025
+- Skills:
+  - Technical: Python, SQL, Pandas, NumPy, Power BI, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras, NLP (NLTK, tokenizers), RAG models, Agent AI, IBM Cloud, AWS (S3, Lambda), Streamlit, OpenCV, Excel
+  - Marketing: SEO, SMM (FB/IG/LinkedIn), Content Strategy, Campaign Mgmt, GA & Reporting, Backlinking, Keyword Research, Email basics
+  - Soft skills: Storytelling, Communication, Problem-solving, Collaboration, Experimentation
+- Services: As listed (5 services with deliverables, stack, timelines, pricing models)
+- Projects: 7 projects with goals/roles/stacks/outcomes (as listed above)
+- Contact:
+  - Email: chukkakumar222@gmail.com
+  - Location: Vizianagaram, Andhra Pradesh, India (IST)
+  - LinkedIn: linkedin.com/in/kumarnaiduchukka
+  - GitHub: github.com/KumarNaiduChukka
+  - Kaggle: optional
+  - Resume link: add when available
+  - Contact form: Name, Email, Message → sends to above email
+- Style preferences:
+  - Dark-only; modern tech + bold & vibrant
+  - Accents: #00FFD8, #4CC3FF, #FF3CA6
+  - Typography: Inter (body), Space Grotesk (headings), monospace for code
+  - Hero: interactive 3D data-viz/neural nodes
+  - UI: Card-based + subtle glassmorphism; rounded corners (12–24px)
+  - Motion: scroll-triggered reveals, micro-interactions (hover glow, orbiting particles)
+  - Inspiration: Dora-style aesthetic, framer.com portfolios, 3dverse.io
+- Special requirements:
+  - Dynamic Projects and Certifications with admin-only “Add” controls; data in JSON or Sheet/CMS; no full reload on updates
+  - Smooth scroll + fade-in when new items appear
+  - Mobile-first responsive
+  - Accessibility-first forms and navigation
+  - Secure inputs; anti-spam
+
+Primary CTAs
+- View Projects
+- Get in Touch
+- Download CV (show when link is provided)
+
+Success Criteria
+- Clear, credible presentation for recruiters (clean hierarchy, measurable outcomes)
+- Memorable visual identity (dark neon + subtle 3D interaction)
+- Easy content updates (JSON/Sheet/CMS, admin-only add buttons)
+- Fast, accessible, and secure
+
+Deliverables
+- Fully responsive site (Home, About, Skills, Services, Portfolio, Experience, Education, Certifications, Contact)
+- Design system (colors, type, components, interaction specs)
+- Implemented dynamic content layer for Projects/Certifications
+- Contact form with backend email integration
+- SEO/analytics and social preview assets
+</portfolio_prompt>

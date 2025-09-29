@@ -1,0 +1,5 @@
+{
+  "functions": "./",
+  "schema": "./schema.ts",
+  "deployment": "https://uncommon-wolverine-963.convex.cloud"
+}

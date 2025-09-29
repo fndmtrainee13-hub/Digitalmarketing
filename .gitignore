@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.next/
+build/
+dist/
+*.log
+
+# Large files
+*.pdf
+*.zip
+*.pptx
+*.csv
+*.ipynb
+*.webp
+**/images/**
+**/img/**
+**/assets/**
+
+# Dependencies in all subdirectories
+**/node_modules/
+**/.next/
+**/build/
+**/dist/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Specific large files
+"Bollineni Bion 16th floor - 1607 Kondapur/FN kanha national park.pdf"
+"0803c25667ea8747c50451347762999f.pdf"
+"DataRoadmap.pdf"
